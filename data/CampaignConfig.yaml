@@ -1,0 +1,90 @@
+# Campaign Configuration
+# =====================
+campaign_id:
+campaign_name:
+created_date:
+last_played:
+status: active | paused | completed | archived
+
+# Narrative Setup
+# ---------------
+setting:
+premise:
+tone: # e.g. gritty, heroic, horror, sandbox
+home_base:
+  name:
+  location:
+  description:
+
+# System Configuration
+# --------------------
+game_system: OSE
+edition: Classic Fantasy | Advanced Fantasy | Mixed
+active_supplements:
+  -  # e.g. "Carcass Crawler Issue 1"
+  -  # e.g. "On Downtime and Demesnes"
+  -  # e.g. "Old School Armory"
+house_rules:
+  -  # list any deviations from RAW
+lethality: deadly | heroic | narrative
+
+# RAG Configuration
+# -----------------
+rules_index: global
+adventure_index: # path to campaign specific adventure index
+campaign_knowledge_path: # path to campaign obsidian folder
+
+# One-to-One Time Tracking
+# ------------------------
+campaign_start_date: # real world date campaign began
+current_ingame_date:
+  year:
+  month:
+  day:
+current_realworld_date: # last played real world date
+time_scale: one_to_one
+
+# Company
+# -------
+company_name:
+company_ledger: # link to Company Ledger note
+home_base_note: # link to Home Base location note
+shared_treasury:
+  gp: 0
+  sp: 0
+  cp: 0
+  ep: 0
+  pp: 0
+company_reputation: # brief reputation summary
+
+# Active Roster
+# -------------
+active_characters:
+  - name:
+    note: # link to character note
+    status: active | inactive | downtime
+    availability_date: # real world date available
+    role: pc | retainer | hireling
+
+# Adventure
+# ---------
+current_adventure: # name of active adventure module or sandbox
+adventure_location: # where the party currently is
+last_session_note: # link to most recent session log
+
+# Session Defaults
+# ----------------
+mentor_mode: on | off
+mentor_verbosity: sparse | moderate | verbose
+default_lethality: deadly | heroic | narrative
+auto_save_interval: 5 # turns between automatic checkpoints
+
+# Obsidian Paths
+# --------------
+vault_root:
+campaign_folder:
+characters_folder:
+sessions_folder:
+locations_folder:
+npcs_folder:
+spell_books_folder:
