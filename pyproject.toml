@@ -1,15 +1,48 @@
 [project]
-name = "robodm"
-version = "0.1.0"
+name = "skaald"
+dynamic = ["version"]
 description = "A TTRPM Game Master (GM) AI agent harness"
 readme = "README.md"
 authors = [{ name = "Liam Nestelroad", email = "nestelroadliam@gmail.com" }]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "cyclopts>=4.15.0",
+    "fastapi>=0.137.2",
+    "httpx>=0.28.1",
+    "pydantic>=2.13.4",
+    "pydantic-ai>=1.107.0",
+    "pydantic-ai-skills>=1.1.0",
+    "pydantic-ai-slim[duckduckgo,web-fetch]>=1.107.0",
+    "pydantic-settings>=2.14.1",
+    "python-slugify>=8.0.4",
+    "pyyaml>=6.0.3",
+    "qdrant-client>=1.18.0",
+    "rich>=15.0.0",
+    "uvicorn>=0.49.0",
+    "wrapper-for-obsidian-cli>=0.1.0",
+]
 
 [project.scripts]
-robodm = "robodm:main"
+skaald = "skaald.main:app"
 
 [build-system]
-requires = ["uv_build>=0.11.2,<0.12.0"]
-build-backend = "uv_build"
+requires = ["hatchling", "uv-dynamic-versioning"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+source = "uv-dynamic-versioning"
+
+[tool.uv-dynamic-versioning]
+dirty = true
+
+[dependency-groups]
+dev = [
+    "deptry>=0.25.1",
+    "jupyterlab>=4.5.8",
+    "jupyterlab-vim>=4.1.4",
+    "mypy>=2.1.0",
+    "pytest>=9.0.3",
+    "pytest-cov>=7.1.0",
+    "pytest-sugar>=1.1.1",
+    "ruff>=0.15.14",
+]
